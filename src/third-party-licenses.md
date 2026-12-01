@@ -932,7 +932,6 @@ DEALINGS IN THE SOFTWARE.
             <li><a href=" https://github.com/wasm-bindgen/wasm-bindgen/tree/master/crates/js-sys ">js-sys 0.3.107</a></li>
             <li><a href=" https://github.com/alexcrichton/proc-macro2 ">proc-macro2 0.4.30</a></li>
             <li><a href=" https://github.com/alexcrichton/scoped-tls ">scoped-tls 1.0.1</a></li>
-            <li><a href=" https://github.com/toml-rs/toml ">toml_datetime 0.6.3</a></li>
             <li><a href=" https://github.com/wasm-bindgen/wasm-bindgen/tree/master/crates/futures ">wasm-bindgen-futures 0.4.80</a></li>
             <li><a href=" https://github.com/wasm-bindgen/wasm-bindgen/tree/main/crates/macro-support ">wasm-bindgen-macro-support 0.2.130</a></li>
             <li><a href=" https://github.com/wasm-bindgen/wasm-bindgen/tree/master/crates/macro ">wasm-bindgen-macro 0.2.130</a></li>
@@ -1672,7 +1671,7 @@ DEALINGS IN THE SOFTWARE.
 <h4>Used by:</h4>
           <ul class="license-used-by">
             <li><a href=" https://github.com/hyperium/http ">http 0.2.12</a></li>
-            <li><a href=" https://github.com/hyperium/http ">http 1.5.0</a></li>
+            <li><a href=" https://github.com/hyperium/http ">http 1.6.0</a></li>
           </ul>
 <pre class="license-text">
 Copyright (c) 2017 http-rs authors
@@ -2548,6 +2547,7 @@ DEALINGS IN THE SOFTWARE.
 <h3 id="MIT">MIT License</h3>
 <h4>Used by:</h4>
           <ul class="license-used-by">
+            <li><a href=" https://github.com/toml-rs/toml ">toml_datetime 0.6.11</a></li>
             <li><a href=" https://github.com/toml-rs/toml ">toml_edit 0.19.15</a></li>
           </ul>
 <pre class="license-text">
