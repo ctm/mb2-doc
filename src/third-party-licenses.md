@@ -3267,7 +3267,7 @@ DEALINGS IN THE SOFTWARE.
             <li><a href=" https://github.com/as1100k/pastey ">pastey 0.1.1</a></li>
             <li><a href=" https://github.com/Manishearth/pathdiff ">pathdiff 0.2.3</a></li>
             <li><a href=" https://github.com/taiki-e/pin-project ">pin-project-internal 1.2.0</a></li>
-            <li><a href=" https://github.com/taiki-e/pin-project-lite ">pin-project-lite 0.2.18</a></li>
+            <li><a href=" https://github.com/taiki-e/pin-project-lite ">pin-project-lite 0.2.19</a></li>
             <li><a href=" https://github.com/taiki-e/pin-project ">pin-project 1.2.0</a></li>
             <li><a href=" https://github.com/dtolnay/prettyplease ">prettyplease 0.2.37</a></li>
             <li><a href=" https://github.com/bkchr/proc-macro-crate ">proc-macro-crate 1.3.1</a></li>
@@ -3571,11 +3571,11 @@ THE SOFTWARE.
 <h4>Used by:</h4>
           <ul class="license-used-by">
             <li><a href=" https://github.com/BurntSushi/aho-corasick ">aho-corasick 1.1.5</a></li>
-            <li><a href=" https://github.com/BurntSushi/jiff ">jiff-core 1.0.2</a></li>
-            <li><a href=" https://github.com/BurntSushi/jiff ">jiff-static 1.0.3</a></li>
+            <li><a href=" https://github.com/BurntSushi/jiff ">jiff-core 1.1.0</a></li>
+            <li><a href=" https://github.com/BurntSushi/jiff ">jiff-static 1.1.0</a></li>
             <li><a href=" https://github.com/BurntSushi/jiff ">jiff-tzdb-platform 1.0.0</a></li>
             <li><a href=" https://github.com/BurntSushi/jiff ">jiff-tzdb 1.0.0</a></li>
-            <li><a href=" https://github.com/BurntSushi/jiff ">jiff 1.0.3</a></li>
+            <li><a href=" https://github.com/BurntSushi/jiff ">jiff 1.1.0</a></li>
             <li><a href=" https://github.com/BurntSushi/memchr ">memchr 2.8.3</a></li>
             <li><a href=" https://github.com/BurntSushi/walkdir ">walkdir 2.5.1</a></li>
           </ul>
