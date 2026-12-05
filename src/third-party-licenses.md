@@ -1888,7 +1888,7 @@ DEALINGS IN THE SOFTWARE.
 <h3 id="MIT">MIT License</h3>
 <h4>Used by:</h4>
           <ul class="license-used-by">
-            <li><a href=" https://github.com/tkaitchuck/ahash ">ahash 0.8.15</a></li>
+            <li><a href=" https://github.com/tkaitchuck/ahash ">ahash 0.8.16</a></li>
           </ul>
 <pre class="license-text">
 Copyright (c) 2018 Tom Kaitchuck
@@ -3224,7 +3224,7 @@ SOFTWARE.
 <h3 id="MIT">MIT License</h3>
 <h4>Used by:</h4>
           <ul class="license-used-by">
-            <li><a href=" https://github.com/rust-lang/rustc-hash ">rustc-hash 2.1.3</a></li>
+            <li><a href=" https://github.com/rust-lang/rustc-hash ">rustc-hash 2.1.4</a></li>
           </ul>
 <pre class="license-text">
 Permission is hereby granted, free of charge, to any
