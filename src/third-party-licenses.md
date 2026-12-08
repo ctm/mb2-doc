@@ -3577,7 +3577,7 @@ THE SOFTWARE.
             <li><a href=" https://github.com/BurntSushi/jiff ">jiff-tzdb 1.0.0</a></li>
             <li><a href=" https://github.com/BurntSushi/jiff ">jiff 1.1.0</a></li>
             <li><a href=" https://github.com/BurntSushi/memchr ">memchr 2.8.4</a></li>
-            <li><a href=" https://github.com/BurntSushi/walkdir ">walkdir 2.5.1</a></li>
+            <li><a href=" https://github.com/BurntSushi/walkdir ">walkdir 3.0.0</a></li>
           </ul>
 <pre class="license-text">
 The MIT License (MIT)
