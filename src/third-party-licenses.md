@@ -1961,7 +1961,7 @@ DEALINGS IN THE SOFTWARE.
 <h3 id="MIT">MIT License</h3>
 <h4>Used by:</h4>
           <ul class="license-used-by">
-            <li><a href=" https://github.com/RustCrypto/utils ">block-buffer 0.12.1</a></li>
+            <li><a href=" https://github.com/RustCrypto/utils ">block-buffer 0.12.2</a></li>
           </ul>
 <pre class="license-text">
 Copyright (c) 2018-2025 The RustCrypto Project Developers
@@ -2107,7 +2107,7 @@ DEALINGS IN THE SOFTWARE.
 <h3 id="MIT">MIT License</h3>
 <h4>Used by:</h4>
           <ul class="license-used-by">
-            <li><a href=" https://github.com/rust-random/getrandom ">getrandom 0.4.3</a></li>
+            <li><a href=" https://github.com/rust-random/getrandom ">getrandom 0.4.4</a></li>
           </ul>
 <pre class="license-text">
 Copyright (c) 2018-2026 The rust-random Project Developers
@@ -3278,7 +3278,7 @@ DEALINGS IN THE SOFTWARE.
             <li><a href=" https://github.com/serde-rs/serde ">serde 1.0.229</a></li>
             <li><a href=" https://github.com/serde-rs/serde ">serde_core 1.0.229</a></li>
             <li><a href=" https://github.com/serde-rs/serde ">serde_derive 1.0.229</a></li>
-            <li><a href=" https://github.com/serde-rs/json ">serde_json 1.0.154</a></li>
+            <li><a href=" https://github.com/serde-rs/json ">serde_json 1.0.157</a></li>
             <li><a href=" https://github.com/dtolnay/syn ">syn 0.15.44</a></li>
             <li><a href=" https://github.com/dtolnay/syn ">syn 1.0.109</a></li>
             <li><a href=" https://github.com/dtolnay/syn ">syn 2.0.119</a></li>
@@ -3576,7 +3576,7 @@ THE SOFTWARE.
             <li><a href=" https://github.com/BurntSushi/jiff ">jiff-tzdb-platform 1.0.0</a></li>
             <li><a href=" https://github.com/BurntSushi/jiff ">jiff-tzdb 1.0.0</a></li>
             <li><a href=" https://github.com/BurntSushi/jiff ">jiff 1.1.0</a></li>
-            <li><a href=" https://github.com/BurntSushi/memchr ">memchr 2.8.3</a></li>
+            <li><a href=" https://github.com/BurntSushi/memchr ">memchr 2.8.4</a></li>
             <li><a href=" https://github.com/BurntSushi/walkdir ">walkdir 2.5.1</a></li>
           </ul>
 <pre class="license-text">
