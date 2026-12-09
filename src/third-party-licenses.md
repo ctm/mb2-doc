@@ -1261,7 +1261,7 @@ DEALINGS IN THE SOFTWARE.
             <li><a href=" https://github.com/withoutboats/heck ">heck 0.5.0</a></li>
             <li><a href=" https://github.com/unicode-rs/unicode-normalization ">unicode-normalization 0.1.26</a></li>
             <li><a href=" https://github.com/unicode-rs/unicode-properties ">unicode-properties 0.1.5</a></li>
-            <li><a href=" https://github.com/unicode-rs/unicode-segmentation ">unicode-segmentation 1.13.3</a></li>
+            <li><a href=" https://github.com/unicode-rs/unicode-segmentation ">unicode-segmentation 1.14.0</a></li>
             <li><a href=" https://github.com/unicode-rs/unicode-xid ">unicode-xid 0.1.0</a></li>
             <li><a href=" https://github.com/unicode-rs/unicode-xid ">unicode-xid 0.2.6</a></li>
           </ul>
@@ -3275,9 +3275,9 @@ DEALINGS IN THE SOFTWARE.
             <li><a href=" https://github.com/dtolnay/quote ">quote 1.0.47</a></li>
             <li><a href=" https://github.com/dtolnay/rustversion ">rustversion 1.0.23</a></li>
             <li><a href=" https://github.com/dtolnay/semver ">semver 1.0.28</a></li>
-            <li><a href=" https://github.com/serde-rs/serde ">serde 1.0.229</a></li>
-            <li><a href=" https://github.com/serde-rs/serde ">serde_core 1.0.229</a></li>
-            <li><a href=" https://github.com/serde-rs/serde ">serde_derive 1.0.229</a></li>
+            <li><a href=" https://github.com/serde-rs/serde ">serde 1.0.230</a></li>
+            <li><a href=" https://github.com/serde-rs/serde ">serde_core 1.0.230</a></li>
+            <li><a href=" https://github.com/serde-rs/serde ">serde_derive 1.0.230</a></li>
             <li><a href=" https://github.com/serde-rs/json ">serde_json 1.0.157</a></li>
             <li><a href=" https://github.com/dtolnay/syn ">syn 0.15.44</a></li>
             <li><a href=" https://github.com/dtolnay/syn ">syn 1.0.109</a></li>
