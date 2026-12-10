@@ -1888,7 +1888,7 @@ DEALINGS IN THE SOFTWARE.
 <h3 id="MIT">MIT License</h3>
 <h4>Used by:</h4>
           <ul class="license-used-by">
-            <li><a href=" https://github.com/tkaitchuck/ahash ">ahash 0.8.16</a></li>
+            <li><a href=" https://github.com/tkaitchuck/ahash ">ahash 0.8.17</a></li>
           </ul>
 <pre class="license-text">
 Copyright (c) 2018 Tom Kaitchuck
@@ -2439,7 +2439,7 @@ DEALINGS IN THE SOFTWARE.
 <h3 id="MIT">MIT License</h3>
 <h4>Used by:</h4>
           <ul class="license-used-by">
-            <li><a href=" https://github.com/RustCrypto/hybrid-array ">hybrid-array 0.4.15</a></li>
+            <li><a href=" https://github.com/RustCrypto/hybrid-array ">hybrid-array 0.4.16</a></li>
           </ul>
 <pre class="license-text">
 Copyright (c) 2022-2026 The RustCrypto Project Developers
@@ -2668,7 +2668,7 @@ THE SOFTWARE IS PROVIDED &quot;AS IS&quot;, WITHOUT WARRANTY OF ANY KIND, EXPRES
 <h3 id="MIT">MIT License</h3>
 <h4>Used by:</h4>
           <ul class="license-used-by">
-            <li><a href=" https://github.com/rust-random/rand ">rand 0.10.4</a></li>
+            <li><a href=" https://github.com/rust-random/rand ">rand 0.10.5</a></li>
             <li><a href=" https://github.com/rust-random/rand ">rand 0.8.8</a></li>
             <li><a href=" https://github.com/rust-random/rand ">rand_core 0.6.4</a></li>
           </ul>
@@ -3353,7 +3353,7 @@ WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 <h4>Used by:</h4>
           <ul class="license-used-by">
             <li><a href=" https://github.com/futursolo/pinned ">pinned 0.1.0</a></li>
-            <li><a href=" https://github.com/jedisct1/rust-siphash ">siphasher 1.0.4</a></li>
+            <li><a href=" https://github.com/jedisct1/rust-siphash ">siphasher 1.0.5</a></li>
             <li><a href=" https://github.com/yewstack/tokise ">tokise 0.2.1</a></li>
           </ul>
 <pre class="license-text">
@@ -3571,13 +3571,13 @@ THE SOFTWARE.
 <h4>Used by:</h4>
           <ul class="license-used-by">
             <li><a href=" https://github.com/BurntSushi/aho-corasick ">aho-corasick 1.1.5</a></li>
-            <li><a href=" https://github.com/BurntSushi/jiff ">jiff-core 1.1.0</a></li>
-            <li><a href=" https://github.com/BurntSushi/jiff ">jiff-static 1.1.0</a></li>
+            <li><a href=" https://github.com/BurntSushi/jiff ">jiff-core 1.1.1</a></li>
+            <li><a href=" https://github.com/BurntSushi/jiff ">jiff-static 1.1.1</a></li>
             <li><a href=" https://github.com/BurntSushi/jiff ">jiff-tzdb-platform 1.0.0</a></li>
             <li><a href=" https://github.com/BurntSushi/jiff ">jiff-tzdb 1.0.0</a></li>
-            <li><a href=" https://github.com/BurntSushi/jiff ">jiff 1.1.0</a></li>
+            <li><a href=" https://github.com/BurntSushi/jiff ">jiff 1.1.1</a></li>
             <li><a href=" https://github.com/BurntSushi/memchr ">memchr 2.8.4</a></li>
-            <li><a href=" https://github.com/BurntSushi/walkdir ">walkdir 3.0.0</a></li>
+            <li><a href=" https://github.com/BurntSushi/walkdir ">walkdir 3.1.0</a></li>
           </ul>
 <pre class="license-text">
 The MIT License (MIT)
