@@ -48,7 +48,7 @@
       
 <h2>Overview of licenses:</h2>
       <ul class="licenses-overview">
-        <li><a href="#MIT">MIT License</a> (219)</li>
+        <li><a href="#MIT">MIT License</a> (221)</li>
         <li><a href="#Unicode-3.0">Unicode License v3</a> (21)</li>
         <li><a href="#MPL-2.0">Mozilla Public License 2.0</a> (7)</li>
         <li><a href="#Apache-2.0">Apache License 2.0</a> (3)</li>
@@ -591,7 +591,7 @@ THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS &quot;AS IS&
 <h3 id="CC0-1.0">Creative Commons Zero v1.0 Universal</h3>
 <h4>Used by:</h4>
           <ul class="license-used-by">
-            <li><a href=" https://github.com/hasenbanck/ppmd-rust ">ppmd-rust 1.5.2</a></li>
+            <li><a href=" https://github.com/hasenbanck/ppmd-rust ">ppmd-rust 1.6.0</a></li>
           </ul>
 <pre class="license-text">
 CC0 1.0 Universal
@@ -1222,7 +1222,7 @@ THE SOFTWARE.
           <ul class="license-used-by">
             <li><a href=" https://github.com/rayon-rs/either ">either 1.19.0</a></li>
             <li><a href=" https://github.com/rust-itertools/itertools ">itertools 0.10.5</a></li>
-            <li><a href=" https://github.com/rust-itertools/itertools ">itertools 0.15.0</a></li>
+            <li><a href=" https://github.com/rust-itertools/itertools ">itertools 0.16.0</a></li>
           </ul>
 <pre class="license-text">
 Copyright (c) 2015
@@ -1488,7 +1488,7 @@ DEALINGS IN THE SOFTWARE.
 <h3 id="MIT">MIT License</h3>
 <h4>Used by:</h4>
           <ul class="license-used-by">
-            <li><a href=" https://github.com/indexmap-rs/indexmap ">indexmap 2.14.2</a></li>
+            <li><a href=" https://github.com/indexmap-rs/indexmap ">indexmap 2.15.0</a></li>
           </ul>
 <pre class="license-text">
 Copyright (c) 2016--2017
@@ -2252,8 +2252,8 @@ DEALINGS IN THE SOFTWARE.
 <h3 id="MIT">MIT License</h3>
 <h4>Used by:</h4>
           <ul class="license-used-by">
-            <li><a href=" https://github.com/tokio-rs/tracing ">tracing-attributes 0.1.31</a></li>
-            <li><a href=" https://github.com/tokio-rs/tracing ">tracing-core 0.1.36</a></li>
+            <li><a href=" https://github.com/tokio-rs/tracing ">tracing-attributes 0.1.32</a></li>
+            <li><a href=" https://github.com/tokio-rs/tracing ">tracing-core 0.1.37</a></li>
             <li><a href=" https://github.com/tokio-rs/tracing ">tracing 0.1.44</a></li>
           </ul>
 <pre class="license-text">
@@ -3071,8 +3071,8 @@ SOFTWARE.
 <h3 id="MIT">MIT License</h3>
 <h4>Used by:</h4>
           <ul class="license-used-by">
-            <li><a href=" https://github.com/momiji-rs/sasso ">sasso-core 0.22.2</a></li>
-            <li><a href=" https://github.com/momiji-rs/sasso ">sasso 0.22.2</a></li>
+            <li><a href=" https://github.com/momiji-rs/sasso ">sasso-core 0.23.0</a></li>
+            <li><a href=" https://github.com/momiji-rs/sasso ">sasso 0.23.0</a></li>
           </ul>
 <pre class="license-text">
 MIT License
@@ -3398,6 +3398,39 @@ THE SOFTWARE IS PROVIDED &quot;AS IS&quot;, WITHOUT WARRANTY OF ANY KIND, EXPRES
 <h3 id="MIT">MIT License</h3>
 <h4>Used by:</h4>
           <ul class="license-used-by">
+            <li><a href=" https://github.com/raphlinus/pulldown-cmark ">pulldown-cmark-escape 0.11.0</a></li>
+            <li><a href=" https://github.com/raphlinus/pulldown-cmark ">pulldown-cmark 0.13.6</a></li>
+          </ul>
+<pre class="license-text">
+The MIT License
+
+Copyright 2015 Google Inc. All rights reserved.
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the &quot;Software&quot;), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in
+all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED &quot;AS IS&quot;, WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+THE SOFTWARE.
+
+
+</pre>
+        </li>
+        <li class="license">
+<h3 id="MIT">MIT License</h3>
+<h4>Used by:</h4>
+          <ul class="license-used-by">
             <li><a href=" https://github.com/anatawa12/deflate64-rs ">deflate64 0.1.12</a></li>
           </ul>
 <pre class="license-text">
@@ -3433,7 +3466,7 @@ SOFTWARE.
 <h3 id="MIT">MIT License</h3>
 <h4>Used by:</h4>
           <ul class="license-used-by">
-            <li><a href=" https://github.com/tokio-rs/tracing ">tracing-core 0.1.36</a></li>
+            <li><a href=" https://github.com/tokio-rs/tracing ">tracing-core 0.1.37</a></li>
             <li><a href=" https://github.com/zip-rs/zip2 ">zip 9.9.0</a></li>
           </ul>
 <pre class="license-text">
@@ -3577,7 +3610,7 @@ THE SOFTWARE.
             <li><a href=" https://github.com/BurntSushi/jiff ">jiff-tzdb 1.0.0</a></li>
             <li><a href=" https://github.com/BurntSushi/jiff ">jiff 1.1.1</a></li>
             <li><a href=" https://github.com/BurntSushi/memchr ">memchr 2.8.4</a></li>
-            <li><a href=" https://github.com/BurntSushi/walkdir ">walkdir 3.1.0</a></li>
+            <li><a href=" https://github.com/BurntSushi/walkdir ">walkdir 3.1.1</a></li>
           </ul>
 <pre class="license-text">
 The MIT License (MIT)
