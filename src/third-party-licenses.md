@@ -2254,7 +2254,7 @@ DEALINGS IN THE SOFTWARE.
           <ul class="license-used-by">
             <li><a href=" https://github.com/tokio-rs/tracing ">tracing-attributes 0.1.32</a></li>
             <li><a href=" https://github.com/tokio-rs/tracing ">tracing-core 0.1.37</a></li>
-            <li><a href=" https://github.com/tokio-rs/tracing ">tracing 0.1.44</a></li>
+            <li><a href=" https://github.com/tokio-rs/tracing ">tracing 0.1.45</a></li>
           </ul>
 <pre class="license-text">
 Copyright (c) 2019 Tokio Contributors
