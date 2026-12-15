@@ -3071,8 +3071,8 @@ SOFTWARE.
 <h3 id="MIT">MIT License</h3>
 <h4>Used by:</h4>
           <ul class="license-used-by">
-            <li><a href=" https://github.com/momiji-rs/sasso ">sasso-core 0.23.0</a></li>
-            <li><a href=" https://github.com/momiji-rs/sasso ">sasso 0.23.0</a></li>
+            <li><a href=" https://github.com/momiji-rs/sasso ">sasso-core 0.23.1</a></li>
+            <li><a href=" https://github.com/momiji-rs/sasso ">sasso 0.23.1</a></li>
           </ul>
 <pre class="license-text">
 MIT License
@@ -3106,7 +3106,7 @@ SOFTWARE.
           <ul class="license-used-by">
             <li><a href=" https://github.com/oconnor663/blake2_simd ">blake2b_simd 1.0.5</a></li>
             <li><a href=" https://gitlab.com/jrobsonchase/newtype ">derive-newtype 0.2.3</a></li>
-            <li><a href=" https://github.com/erwanvivien/fast_qr/ ">fast_qr 0.14.0</a></li>
+            <li><a href=" https://github.com/erwanvivien/fast_qr/ ">fast_qr 0.15.0</a></li>
             <li><a href=" https://github.com/rustwasm/gloo/tree/master/crates/console ">gloo-console 0.3.0</a></li>
             <li><a href=" https://github.com/rustwasm/gloo/tree/master/crates/dialogs ">gloo-dialogs 0.2.0</a></li>
             <li><a href=" https://github.com/rustwasm/gloo/tree/master/crates/events ">gloo-events 0.2.0</a></li>
@@ -6200,7 +6200,7 @@ ICU 1.8.1 to ICU 57.1 © 1995-2016 International Business Machines Corporation a
 <h3 id="Zlib">zlib License</h3>
 <h4>Used by:</h4>
           <ul class="license-used-by">
-            <li><a href=" https://github.com/trifectatechfoundation/zlib-rs ">zlib-rs 0.6.9</a></li>
+            <li><a href=" https://github.com/trifectatechfoundation/zlib-rs ">zlib-rs 0.6.10</a></li>
           </ul>
 <pre class="license-text">
 (C) 2024 Trifecta Tech Foundation 
@@ -6230,7 +6230,7 @@ freely, subject to the following restrictions:
 <h3 id="bzip2-1.0.6">bzip2 and libbzip2 License v1.0.6</h3>
 <h4>Used by:</h4>
           <ul class="license-used-by">
-            <li><a href=" https://github.com/trifectatechfoundation/libbzip2-rs ">libbz2-rs-sys 0.2.7</a></li>
+            <li><a href=" https://github.com/trifectatechfoundation/libbzip2-rs ">libbz2-rs-sys 0.2.8</a></li>
           </ul>
 <pre class="license-text">
 
