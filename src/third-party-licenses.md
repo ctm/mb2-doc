@@ -2070,7 +2070,7 @@ DEALINGS IN THE SOFTWARE.
 <h3 id="MIT">MIT License</h3>
 <h4>Used by:</h4>
           <ul class="license-used-by">
-            <li><a href=" https://github.com/RustCrypto/sponges ">keccak 0.2.3</a></li>
+            <li><a href=" https://github.com/RustCrypto/sponges ">keccak 0.2.4</a></li>
             <li><a href=" https://github.com/RustCrypto/utils ">zeroize 1.9.2</a></li>
           </ul>
 <pre class="license-text">
@@ -3071,8 +3071,8 @@ SOFTWARE.
 <h3 id="MIT">MIT License</h3>
 <h4>Used by:</h4>
           <ul class="license-used-by">
-            <li><a href=" https://github.com/momiji-rs/sasso ">sasso-core 0.23.1</a></li>
-            <li><a href=" https://github.com/momiji-rs/sasso ">sasso 0.23.1</a></li>
+            <li><a href=" https://github.com/momiji-rs/sasso ">sasso-core 0.23.2</a></li>
+            <li><a href=" https://github.com/momiji-rs/sasso ">sasso 0.23.2</a></li>
           </ul>
 <pre class="license-text">
 MIT License
@@ -3224,7 +3224,7 @@ SOFTWARE.
 <h3 id="MIT">MIT License</h3>
 <h4>Used by:</h4>
           <ul class="license-used-by">
-            <li><a href=" https://github.com/rust-lang/rustc-hash ">rustc-hash 2.1.4</a></li>
+            <li><a href=" https://github.com/rust-lang/rustc-hash ">rustc-hash 2.1.5</a></li>
           </ul>
 <pre class="license-text">
 Permission is hereby granted, free of charge, to any
