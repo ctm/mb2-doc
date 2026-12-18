@@ -276,7 +276,7 @@
 <h3 id="Apache-2.0">Apache License 2.0</h3>
 <h4>Used by:</h4>
           <ul class="license-used-by">
-            <li><a href=" https://github.com/hasenbanck/lzma-rust2/ ">lzma-rust2 0.25.0</a></li>
+            <li><a href=" https://github.com/hasenbanck/lzma-rust2/ ">lzma-rust2 0.26.1</a></li>
           </ul>
 <pre class="license-text">
                                  Apache License
@@ -3071,8 +3071,8 @@ SOFTWARE.
 <h3 id="MIT">MIT License</h3>
 <h4>Used by:</h4>
           <ul class="license-used-by">
-            <li><a href=" https://github.com/momiji-rs/sasso ">sasso-core 0.23.2</a></li>
-            <li><a href=" https://github.com/momiji-rs/sasso ">sasso 0.23.2</a></li>
+            <li><a href=" https://github.com/momiji-rs/sasso ">sasso-core 0.23.3</a></li>
+            <li><a href=" https://github.com/momiji-rs/sasso ">sasso 0.23.3</a></li>
           </ul>
 <pre class="license-text">
 MIT License
@@ -3467,7 +3467,7 @@ SOFTWARE.
 <h4>Used by:</h4>
           <ul class="license-used-by">
             <li><a href=" https://github.com/tokio-rs/tracing ">tracing-core 0.1.37</a></li>
-            <li><a href=" https://github.com/zip-rs/zip2 ">zip 9.9.0</a></li>
+            <li><a href=" https://github.com/zip-rs/zip2 ">zip 9.10.0</a></li>
           </ul>
 <pre class="license-text">
 The MIT License (MIT)
