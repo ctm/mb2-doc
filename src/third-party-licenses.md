@@ -1961,7 +1961,7 @@ DEALINGS IN THE SOFTWARE.
 <h3 id="MIT">MIT License</h3>
 <h4>Used by:</h4>
           <ul class="license-used-by">
-            <li><a href=" https://github.com/RustCrypto/utils ">block-buffer 0.12.2</a></li>
+            <li><a href=" https://github.com/RustCrypto/utils ">block-buffer 0.12.3</a></li>
           </ul>
 <pre class="license-text">
 Copyright (c) 2018-2025 The RustCrypto Project Developers
