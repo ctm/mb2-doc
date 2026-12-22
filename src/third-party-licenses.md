@@ -3467,7 +3467,7 @@ SOFTWARE.
 <h4>Used by:</h4>
           <ul class="license-used-by">
             <li><a href=" https://github.com/tokio-rs/tracing ">tracing-core 0.1.37</a></li>
-            <li><a href=" https://github.com/zip-rs/zip2 ">zip 9.10.0</a></li>
+            <li><a href=" https://github.com/zip-rs/zip2 ">zip 9.10.1</a></li>
           </ul>
 <pre class="license-text">
 The MIT License (MIT)
