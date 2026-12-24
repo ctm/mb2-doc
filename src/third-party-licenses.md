@@ -48,7 +48,7 @@
       
 <h2>Overview of licenses:</h2>
       <ul class="licenses-overview">
-        <li><a href="#MIT">MIT License</a> (221)</li>
+        <li><a href="#MIT">MIT License</a> (219)</li>
         <li><a href="#Unicode-3.0">Unicode License v3</a> (21)</li>
         <li><a href="#MPL-2.0">Mozilla Public License 2.0</a> (7)</li>
         <li><a href="#Apache-2.0">Apache License 2.0</a> (3)</li>
@@ -931,7 +931,6 @@ DEALINGS IN THE SOFTWARE.
             <li><a href=" https://github.com/rust-lang/cfg-if ">cfg-if 1.0.5</a></li>
             <li><a href=" https://github.com/wasm-bindgen/wasm-bindgen/tree/master/crates/js-sys ">js-sys 0.3.107</a></li>
             <li><a href=" https://github.com/alexcrichton/proc-macro2 ">proc-macro2 0.4.30</a></li>
-            <li><a href=" https://github.com/alexcrichton/scoped-tls ">scoped-tls 1.0.1</a></li>
             <li><a href=" https://github.com/wasm-bindgen/wasm-bindgen/tree/master/crates/futures ">wasm-bindgen-futures 0.4.80</a></li>
             <li><a href=" https://github.com/wasm-bindgen/wasm-bindgen/tree/main/crates/macro-support ">wasm-bindgen-macro-support 0.2.130</a></li>
             <li><a href=" https://github.com/wasm-bindgen/wasm-bindgen/tree/master/crates/macro ">wasm-bindgen-macro 0.2.130</a></li>
@@ -2475,42 +2474,6 @@ DEALINGS IN THE SOFTWARE.
 <h3 id="MIT">MIT License</h3>
 <h4>Used by:</h4>
           <ul class="license-used-by">
-            <li><a href=" https://github.com/Ekleog/indexed-db ">indexed-db 0.4.2</a></li>
-          </ul>
-<pre class="license-text">
-Copyright (c) 2024 Leo Gaspard
-
-Permission is hereby granted, free of charge, to any
-person obtaining a copy of this software and associated
-documentation files (the &quot;Software&quot;), to deal in the
-Software without restriction, including without
-limitation the rights to use, copy, modify, merge,
-publish, distribute, sublicense, and/or sell copies of
-the Software, and to permit persons to whom the Software
-is furnished to do so, subject to the following
-conditions:
-
-The above copyright notice and this permission notice
-shall be included in all copies or substantial portions
-of the Software.
-
-THE SOFTWARE IS PROVIDED &quot;AS IS&quot;, WITHOUT WARRANTY OF
-ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED
-TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A
-PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT
-SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY
-CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION
-OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR
-IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
-DEALINGS IN THE SOFTWARE.
-
-
-</pre>
-        </li>
-        <li class="license">
-<h3 id="MIT">MIT License</h3>
-<h4>Used by:</h4>
-          <ul class="license-used-by">
             <li><a href=" https://github.com/RustCrypto/utils ">sponge-cursor 0.1.0</a></li>
           </ul>
 <pre class="license-text">
@@ -3353,7 +3316,7 @@ WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 <h4>Used by:</h4>
           <ul class="license-used-by">
             <li><a href=" https://github.com/futursolo/pinned ">pinned 0.1.0</a></li>
-            <li><a href=" https://github.com/jedisct1/rust-siphash ">siphasher 1.0.5</a></li>
+            <li><a href=" https://github.com/jedisct1/rust-siphash ">siphasher 1.0.6</a></li>
             <li><a href=" https://github.com/yewstack/tokise ">tokise 0.2.1</a></li>
           </ul>
 <pre class="license-text">
