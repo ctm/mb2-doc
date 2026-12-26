@@ -1,8 +1,12 @@
 # Privacy
 
-At the time this page was written, every detail was correct.  However,
-while mb2 is still under rapid development, there's a chance that some
-of the information on this page may inadvertently become outdated.
+At the time this page was written (in 2022), every detail was correct.
+However, Mb2 is under rapid development, and as of December 25th,
+2026, some of the information on this page is inadvertently
+outdated. There is currently a GitHub issue
+([#2293](https://github.com/ctm/mb2-doc/issues/2293#issuecomment-8080334746)) that lists
+things to change on this page.
+
 So, don't bet your life&mdash;or anyone else's&mdash;that the
 information here is correct.
 
