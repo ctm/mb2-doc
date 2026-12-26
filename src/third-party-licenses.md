@@ -3234,7 +3234,7 @@ DEALINGS IN THE SOFTWARE.
             <li><a href=" https://github.com/taiki-e/pin-project ">pin-project 1.2.0</a></li>
             <li><a href=" https://github.com/dtolnay/prettyplease ">prettyplease 0.2.37</a></li>
             <li><a href=" https://github.com/bkchr/proc-macro-crate ">proc-macro-crate 1.3.1</a></li>
-            <li><a href=" https://github.com/dtolnay/proc-macro2 ">proc-macro2 1.0.107</a></li>
+            <li><a href=" https://github.com/dtolnay/proc-macro2 ">proc-macro2 1.0.112</a></li>
             <li><a href=" https://github.com/dtolnay/quote ">quote 1.0.47</a></li>
             <li><a href=" https://github.com/dtolnay/rustversion ">rustversion 1.0.23</a></li>
             <li><a href=" https://github.com/dtolnay/semver ">semver 1.0.28</a></li>
