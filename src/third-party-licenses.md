@@ -1006,7 +1006,7 @@ THE SOFTWARE.
 <h3 id="MIT">MIT License</h3>
 <h4>Used by:</h4>
           <ul class="license-used-by">
-            <li><a href=" https://github.com/bitflags/bitflags ">bitflags 2.13.2</a></li>
+            <li><a href=" https://github.com/bitflags/bitflags ">bitflags 2.13.3</a></li>
             <li><a href=" https://github.com/rust-lang/log ">log 0.4.35</a></li>
             <li><a href=" https://github.com/rust-num/num-integer ">num-integer 0.1.47</a></li>
             <li><a href=" https://github.com/rust-num/num-rational ">num-rational 0.4.2</a></li>
@@ -3605,13 +3605,13 @@ THE SOFTWARE.
 <h3 id="MIT">MIT License</h3>
 <h4>Used by:</h4>
           <ul class="license-used-by">
-            <li><a href=" https://github.com/ia0/data-encoding ">data-encoding 2.11.1</a></li>
+            <li><a href=" https://github.com/ia0/data-encoding ">data-encoding 2.12.0</a></li>
           </ul>
 <pre class="license-text">
 The MIT License (MIT)
 
-Copyright (c) 2015-2020 Julien Cretin
-Copyright (c) 2017-2020 Google Inc.
+Copyright (c) 2015 Julien Cretin
+Copyright (c) 2017 Google Inc.
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the &quot;Software&quot;), to deal
